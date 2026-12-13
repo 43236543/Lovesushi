@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина — LoveСуши</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <button class="menu-button" type="button">☰</button>
+        <div class="logo">
+            <a href="index.html"><img src="images/logo.svg" alt="LavSushi"></a>
+        </div>
+        <div class="delivery-info"><span>Бийск — Доставка 40 мин</span></div>
+        <nav class="navigation">
+            <a href="index.html">Главная</a>
+            <a href="index.html#menu">Меню</a>
+            <a href="index.html#offers">Акции</a>
+            <a href="cart.html">Доставка и оплата</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+        <div class="header-contacts">
+            <p>8 (960) 950-41-41</p>
+            <span>Ежедневно 10:00–22:30</span>
+        </div>
+        <div class="header-buttons">
+            <a href="index.html#menu" class="search-button"><img src="images/lupa.svg" alt="Поиск"></a>
+            <a href="cart.html" class="cart-button">
+                <span class="cart-icon"><img src="images/cart.svg" alt="Корзина"></span>
+                <span class="cart-text">Корзина: 0 ₽</span>
+                <span>0</span>
+            </a>
+        </div>
+    </div>
+</header>
+
+<main class="cart-page">
+    <div class="container">
+        <h1>Корзина</h1>
+
+        <div class="cart-content">
+            <section class="order-section">
+                <h2>Оформление заказа</h2>
+
+                <form class="order-form" id="order-form">
+                    <h3>Способ получения</h3>
+
+                    <div class="delivery-options">
+                        <label>
+                            <input type="radio" name="delivery" value="delivery">
+                            Доставка
+                        </label>
+                        <label>
+                            <input type="radio" name="delivery" value="pickup" checked>
+                            Самовывоз <span class="discount">-20%</span>
+                        </label>
+                    </div>
+
+                    <div class="pickup-fields">
+                        <p>Адрес самовывоза: г. Бийск, ул. Советская 212/2</p>
+                    </div>
+
+                    <h3>Контактные данные</h3>
+
+                    <div class="contact-fields">
+                        <input type="text" name="name" placeholder="Ваше имя" required>
+                        <input type="tel" name="phone" placeholder="Номер телефона" required>
+                    </div>
+
+                    <div class="delivery-fields">
+                        <h3>Адрес доставки</h3>
+                        <input type="text" name="street" id="street" placeholder="Улица, номер дома и квартира">
+                        <div class="address-row">
+                            <input type="text" name="entrance" placeholder="Подъезд">
+                            <input type="text" name="floor" placeholder="Этаж">
+                        </div>
+                    </div>
+
+                    <h3>Способ оплаты</h3>
+
+                    <div class="payment-options">
+                        <label>
+                            <input type="radio" name="payment" value="cash">
+                            Наличные
+                        </label>
+                        <label>
+                            <input type="radio" name="payment" value="card" checked>
+                            Карта
+                        </label>
+                    </div>
+
+                    <textarea name="comment" placeholder="Комментарий"></textarea>
+                    <input type="text" name="promo" id="promo-input" placeholder="Промокод (например LOVE22)">
+
+                    <p id="promo-message"></p>
+                </form>
+
+                <div class="order-total">
+                    <div>
+                        <strong>Товары:</strong>
+                        <strong id="products-total">0 ₽</strong>
+                    </div>
+                    <div class="promo-total">
+                        <strong>Промокод:</strong>
+                        <strong id="promo-total">- 0 ₽</strong>
+                    </div>
+                    <div id="pickup-discount-row" style="display: none;">
+                        <strong>Скидка за самовывоз:</strong>
+                        <strong id="pickup-discount">- 0 ₽</strong>
+                    </div>
+                    <div>
+                        <strong>Доставка:</strong>
+                        <strong id="delivery-price">300 ₽</strong>
+                    </div>
+                    <div class="total-price">
+                        <strong>К оплате</strong>
+                        <strong id="final-total">0 ₽</strong>
+                    </div>
+                </div>
+
+                <button type="submit" class="order-button" form="order-form">Оформить заказ</button>
+            </section>
+
+            <div class="cart-products">
+                <div class="cart-products-header">
+                    <h2>Ваш заказ</h2>
+                    <button type="button" class="clear-cart">Очистить</button>
+                </div>
+
+                <div id="cart-items"></div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer" id="contacts">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-about">
+                <img src="images/logo.svg" alt="LavSushi">
+                <div>
+                    <h3>Бийск. Доставка по всему городу</h3>
+                    <p>Доставка свежих роллов, суши, поке и горячих пицц. Готовим с любовью из лучших ингредиентов.</p>
+                </div>
+            </div>
+            <div class="footer-address" id="delivery">
+                <h4>Адрес:</h4>
+                <p>г. Бийск, ул. Советская, 212/2</p>
+                <p>Ежедневно 10:00–22:30</p>
+            </div>
+            <div class="footer-phone">
+                <h4>Заказ по телефону:</h4>
+                <p>8 (960) 950-41-41</p>
+                <p>8 (913) 364-45-81</p>
+            </div>
+            <div class="footer-app">
+                <h4>Удобнее в приложении</h4>
+                <p>Google Play</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2014–2026 лавсуши22.рф. Все права защищены</p>
+            <a href="#">Политика конфиденциальности</a>
+        </div>
+    </div>
+</footer>
+
+<script src="cart.js"></script>
+</body>
+</html>

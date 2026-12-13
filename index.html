@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoveСуши — доставка суши и роллов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <button class="menu-button" type="button">☰</button>
+        <div class="logo">
+            <a href="index.html"><img src="images/logo.svg" alt="LavSushi"></a>
+        </div>
+        <div class="delivery-info"><span>Бийск — Доставка 40 мин</span></div>
+        <nav class="navigation">
+            <a href="index.html" class="active">Главная</a>
+            <a href="#menu">Меню</a>
+            <a href="#offers">Акции</a>
+            <a href="cart.html">Доставка и оплата</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+        <div class="header-contacts">
+            <p>8 (960) 950-41-41</p>
+            <span>Ежедневно 10:00–22:30</span>
+        </div>
+        <div class="header-buttons">
+            <a href="#menu" class="search-button"><img src="images/lupa.svg" alt="Поиск"></a>
+            <a href="cart.html" class="cart-button">
+                <span class="cart-icon"><img src="images/cart.svg" alt="Корзина"></span>
+                <span class="cart-text">Корзина: 0 ₽</span>
+                <span>0</span>
+            </a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-label">Японская кухня с доставкой по Бийску</span>
+                    <h1><span>ЛАВ</span>СУШИ.<br><span>РОЛЛЫ</span>, в которые<br>влюбляются</h1>
+                    <p>Охлаждённый фарерский лосось, нежный сливочный сыр Cremmette и отборный японский рис. Готовим строго из-под ножа и привозим по Бийску от <b>40 минут.</b></p>
+                    <div class="hero-buttons">
+                        <a href="#menu" class="button">Выбрать сет</a>
+                        <a href="#menu" class="button-light">Открыть всё меню</a>
+                    </div>
+                    <div class="advantages">
+                        <div class="advantage">
+                            <span>⚡</span>
+                            <div><h3>от 40 мин</h3><p>Быстрая доставка</p></div>
+                        </div>
+                        <div class="advantage">
+                            <span>★</span>
+                            <div><h3>4.8</h3><p>2ГИС и Яндекс</p></div>
+                        </div>
+                        <div class="advantage">
+                            <span>🎁</span>
+                            <div><h3>от 700 ₽</h3><p>Бесплатно по городу</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero-rolls.svg" alt="Роллы LavSushi">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories" id="menu">
+        <div class="category">
+            <div class="category-item active" data-category="all">
+                <img src="images/book.svg" alt=""><p>Всё меню</p>
+            </div>
+            <div class="category-item" data-category="cold">
+                <img src="images/snope.svg" alt=""><p>Холодные роллы</p>
+            </div>
+            <div class="category-item" data-category="hot">
+                <img src="images/hot.svg" alt=""><p>Горячие</p>
+            </div>
+            <div class="category-item" data-category="sets">
+                <img src="images/sets.svg" alt=""><p>Сеты</p>
+            </div>
+            <div class="category-item" data-category="soups">
+                <img src="images/sup.svg" alt=""><p>Поке и супы</p>
+            </div>
+            <div class="category-item" data-category="pizza">
+                <img src="images/pizza.svg" alt=""><p>Пицца</p>
+            </div>
+            <div class="category-item" data-category="snacks">
+                <img src="images/fri.svg" alt=""><p>Закуски</p>
+            </div>
+            <div class="category-item" data-category="drinks">
+                <img src="images/drink.svg" alt=""><p>Напитки</p>
+            </div>
+            <div class="category-item" data-category="burgers">
+                <img src="images/burger.svg" alt=""><p>Бургеры</p>
+            </div>
+            <div class="category-item" data-category="desserts">
+                <img src="images/chesskeik.svg" alt=""><p>Десерты</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="search-section">
+        <div class="container">
+            <div class="search">
+                <input type="text" id="search" placeholder="Быстрый поиск по названию или составу">
+            </div>
+            <div class="sorting">
+                <label for="sort">Сортировка:</label>
+                <select id="sort">
+                    <option value="cheap">Сначала дешевле</option>
+                    <option value="expensive">Сначала дороже</option>
+                    <option value="popular">По популярности</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <section class="popular">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <span>Популярное в меню</span>
+                    <h2>Хиты продаж</h2>
+                </div>
+                <a href="#menu">Всё меню →</a>
+            </div>
+
+            <div class="products">
+                <div class="product" data-id="philadelphia" data-category="cold">
+                    <img src="images/philadelphia.svg" alt="Филадельфия Люкс">
+                    <h3>Филадельфия Люкс</h3>
+                    <span class="product-weight">350 г</span>
+                    <p>Охлаждённый лосось, сливочный сыр Cremmette, свежий огурец, рис, нори.</p>
+                    <div class="product-bottom"><b>540 ₽</b><button type="button">+</button></div>
+                </div>
+
+                <div class="product" data-id="crab" data-category="hot">
+                    <img src="images/crab.svg" alt="Запечённый с крабом">
+                    <h3>Запечённый с крабом</h3>
+                    <span class="product-weight">360 г</span>
+                    <p>Нежный краб, творожный сыр, икра масаго, запечённая шапочка, соус унаги.</p>
+                    <div class="product-bottom"><b>560 ₽</b><button type="button">+</button></div>
+                </div>
+
+                <div class="product" data-id="dragon" data-category="cold">
+                    <img src="images/dragon.svg" alt="Дракон с угрём">
+                    <h3>Дракон с угрём</h3>
+                    <span class="product-weight">350 г</span>
+                    <p>Копчёный угорь, творожный крем, авокадо, огурец, соус унаги, кунжут.</p>
+                    <div class="product-bottom"><b>640 ₽</b><button type="button">+</button></div>
+                </div>
+
+                <div class="product" data-id="shrimp" data-category="cold">
+                    <img src="images/shrimp.svg" alt="Суши креветка">
+                    <h3>Суши креветка</h3>
+                    <span class="product-weight">340 г</span>
+                    <p>Тигровая креветка, сливочный сыр, авокадо, икра тобико.</p>
+                    <div class="product-bottom"><b>570 ₽</b><button type="button">+</button></div>
+                </div>
+
+                <div class="product" data-id="love-story" data-category="sets">
+                    <img src="images/love-story.svg" alt="Сет Лав Стори">
+                    <h3>Сет «Лав Стори»</h3>
+                    <span class="product-weight">1350 г</span>
+                    <p>Филадельфия, калифорния с креветкой, запечённый с крабом, дракон.</p>
+                    <div class="product-bottom"><b>1340 ₽</b><button type="button">+</button></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pizza-banner" id="offers">
+        <div class="container">
+            <div class="pizza-content">
+                <div class="pizza-text">
+                    <span>При самовывозе</span>
+                    <h2>Любая пицца<br><span>со скидкой 20%</span></h2>
+                    <p>При оформлении заказа на самовывоз из нашего филиала в Бийске. Выпекаем на тонком тесте с тянущейся моцареллой.</p>
+                    <a href="#menu" class="button">Выбрать пиццу</a>
+                </div>
+                <div class="pizza-image">
+                    <img src="images/pizza-banner.svg" alt="Пицца LavSushi">
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer" id="contacts">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-about">
+                <img src="images/logo.svg" alt="LavSushi">
+                <div>
+                    <h3>Бийск. Доставка по всему городу</h3>
+                    <p>Доставка свежих роллов, суши, поке и горячих пицц. Готовим с любовью из лучших ингредиентов.</p>
+                </div>
+            </div>
+            <div class="footer-address" id="delivery">
+                <h4>Адрес:</h4>
+                <p>г. Бийск, ул. Советская, 212/2</p>
+                <p>Ежедневно 10:00–22:30</p>
+            </div>
+            <div class="footer-phone">
+                <h4>Заказ по телефону:</h4>
+                <p>8 (960) 950-41-41</p>
+                <p>8 (913) 364-45-81</p>
+            </div>
+            <div class="footer-app">
+                <h4>Удобнее в приложении</h4>
+                <p>Google Play</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2014–2026 лавсуши22.рф. Все права защищены</p>
+            <a href="#">Политика конфиденциальности</a>
+        </div>
+    </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
